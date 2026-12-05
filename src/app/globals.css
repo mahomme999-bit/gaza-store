@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --olive: #66804a; }
+* { box-sizing: border-box; }
+html { direction: rtl; }
+body { margin: 0; background: #faf8f2; color: #203026; font-family: Tahoma, Arial, sans-serif; }
+button, input, textarea, select { font: inherit; }
+button { cursor: pointer; }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #d8dbcF; border-radius: 20px; }
